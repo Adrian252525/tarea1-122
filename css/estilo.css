@@ -1,0 +1,38 @@
+.caja1 {
+    border: 2px solid #1e90ff;
+    padding: 16px;
+    margin: 16px;
+    background: #e6f0fa;
+    text-align: center;
+}
+
+.caja2 {
+    border: 2px solid #28a745;
+    padding: 16px;
+    margin: 16px;
+    background: #eafbe7;
+}
+
+.caja3 {
+    border: 2px solid #ffc107;
+    padding: 16px;
+    margin: 16px;
+    background: #fffbe6;
+}
+
+.caja4 {
+    border: 2px solid #dc3545;
+    padding: 16px;
+    margin: 16px;
+    background: #fdeaea;
+}
+
+.caja5 {
+    border-top: 3px solid #343a40;
+    background: #f1f1f1;
+    padding: 12px;
+    margin-top: 32px;
+    text-align: center;
+    font-weight: bold;
+    color: #343a40;
+}
